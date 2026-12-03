@@ -4,6 +4,8 @@
 // We will use the integers 0, 1, and 2 to represent the color red, white, and blue, respectively.
 // You must solve this problem without using the library's sort function.
 
+//Time Complexity: O(n)
+//Space Complexity: O(1)
 class Solution {
 public:
     void sortColors(vector<int>& v) {

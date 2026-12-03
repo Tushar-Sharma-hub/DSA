@@ -3,6 +3,8 @@
 // such that i != j, i != k, and j != k, and nums[i] + nums[j] + nums[k] == 0.
 // Notice that the solution set must not contain duplicate triplets.
 
+//Time Complexity: O(n^2)
+//Space Complexity: O(1)
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
