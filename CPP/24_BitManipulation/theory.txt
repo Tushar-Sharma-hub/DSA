@@ -1,0 +1,24 @@
+Conversions : Decimal to binary(Divide by 2 , reverse remainders is the binary for that decimal)
+Binary to Decimal(Index from right to left (0 to n) then take 2 power index + the binary number.)
+When we store element like x=12 , then 12 is stored in binary format in pc(when fetching it reverse conversion happens) and 
+for int->32 bits , long long -> 64 bits
+
+1's compliment just changes all 0 to 1 and 1 to 0.
+2's compliment add 1 to 1's compliment.
+XOR-> Same=0,o/w=1 (no. of one odd then 1 and if even then 0)
+
+Right Shift -> take element from right of the binary (13(1101)>>2 then 1101 which is 13 will be 0011 which is 3.)
+So, x>>k = (x/2^k). (because like binary in decimal is conversted with 2 power , so when we remove k from right we remove 2 power k
+, hence x/2^k remain of the decimal number when we right shift it with k.)
+
+Storing negative numbers -> We know 32 bits are assgined for int , so 31st bit is assigned for sign (_(31st) _ _ _ _ _ _ _ to _(0))
+0-> +ve , 1-> -ve
+
+Max value we can store in integer is (2^31-1) INT_MAX and (-2^31) INT_MIN.
+
+Left shift -> Shifts to left (increments)
+(13(1101)<<1) then 11010(26).
+so x<<k = x*2^k
+
+Not(~)-> first flip it , then if it's negative then do the 2's compliment.
+(negatives are stored in 2's compliment, like for -5 , you have to find first binary of 5 then do 2's compliment then that will be the -5 binary.)
