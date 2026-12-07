@@ -5,7 +5,7 @@ for int->32 bits , long long -> 64 bits
 
 1's compliment just changes all 0 to 1 and 1 to 0.
 2's compliment add 1 to 1's compliment.
-XOR-> Same=0,o/w=1 (no. of one odd then 1 and if even then 0)
+XOR(^)-> Same=0,o/w=1 (no. of one odd then 1 and if even then 0)
 
 Right Shift -> take element from right of the binary (13(1101)>>2 then 1101 which is 13 will be 0011 which is 3.)
 So, x>>k = (x/2^k). (because like binary in decimal is conversted with 2 power , so when we remove k from right we remove 2 power k
