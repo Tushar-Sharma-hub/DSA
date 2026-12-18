@@ -55,7 +55,7 @@ public:
     }
 };
 
-//Crackhead Approach
+//Crackhead Approach (Optimized Approach :) )
 //Binary Search
 class Solution {
 public:
