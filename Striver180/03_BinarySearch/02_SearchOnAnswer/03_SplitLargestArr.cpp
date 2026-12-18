@@ -59,40 +59,33 @@ public:
 //Binary Search
 class Solution {
 public:
-    bool canSplit(vector<int>& nums, int m, long long largest) {
-        int subarray = 1;
-        long long curSum = 0;
-
-        for (int n : nums) {
-            curSum += n;
-
-            if (curSum > largest) {
-                subarray++;
-                curSum = n;
+    bool canSplit(vector<int>& nums,int msum,int k){
+        int csum=0,nsa=1;
+        for(int n:nums){
+            csum+=n;
+            if(csum>msum){
+                nsa++;
+                csum=n;
             }
         }
-
-        return subarray <= m;
+        return nsa<=k;
     }
-
-    int splitArray(vector<int>& nums, int m) {
-        long long l = *max_element(nums.begin(), nums.end());
-        long long r = accumulate(nums.begin(), nums.end(), 0LL);
-
-        long long res = r;
-
-        while (l <= r) {
-            long long mid = l + (r - l) / 2;
-
-            if (canSplit(nums, m, mid)) {
-                res = mid;
-                r = mid - 1;
-            } 
-            else {
-                l = mid + 1;
-            }
+    int splitArray(vector<int>& nums, int k) {
+        int me=INT_MIN;
+        int sum=0;
+        for(int num:nums){
+            if(num>me) me=num;
+            sum+=num;
         }
-
-        return res;
+        int low=me,high=sum;
+        int ans=-1;
+        while(low<=high){
+            int mid=low+(high-low)/2;
+            if(canSplit(nums,mid,k)){
+                ans=mid;
+                high=mid-1;
+            }else low=mid+1;
+        }
+        return ans;
     }
 };
